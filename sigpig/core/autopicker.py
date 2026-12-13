@@ -247,7 +247,7 @@ tuple, time_Periods: list, filter=False, response=False) -> np.ndarray:
         # define the station name and channel from filepath
         # EDIT THIS SECTION TO MATCH YOUR FILEPATH FORMAT
         # my filepaths look like the following:
-        # /Users/human/Desktop/RR_MSEED/5A.27..DP1.2018-03-13T00.00.00.ms
+        # ~/Desktop/RR_MSEED/5A.27..DP1.2018-03-13T00.00.00.ms
         # so I extract the station from the filename.
         # First, isolate the filename from the filepath (assuming filename
         # doesn't contain /)
@@ -274,10 +274,10 @@ tuple, time_Periods: list, filter=False, response=False) -> np.ndarray:
             if response:
                 if period_Trace.stats.network == "UW":
                     invfile = \
-                        '/Users/human/git/noisepicker-private/resps/RESP.' + period_Trace.stats.station \
+                        '~/git/noisepicker-private/resps/RESP.' + period_Trace.stats.station \
                         + '.' + period_Trace.stats.network + '..' + period_Trace.stats.channel
                 else:
-                    invfile = '/Users/human/git/noisepicker-private/resps/RESP.' + period_Trace.stats.network \
+                    invfile = '~/git/noisepicker-private/resps/RESP.' + period_Trace.stats.network \
                               + '.' + period_Trace.stats.station + '..' + period_Trace.stats.channel
                 inv = read_inventory(path_or_file_object=invfile,
                                      format='RESP')

@@ -250,7 +250,7 @@ def plot_Time_Series_And_Spectrogram(doi, doi_end, files_path, filter=False,
         doi_end = UTCDateTime("2016-09-26T09:33:00.0Z") # period end
 
         # define time series files path
-        files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/picked"
+        files_path = "~/Dropbox/Research/Alaska/build_templates/picked"
 
         # bandpass filter from 2-8 Hz
         filter = True
@@ -300,7 +300,7 @@ def plot_Time_Series_And_Spectrogram(doi, doi_end, files_path, filter=False,
         doi_end = UTCDateTime("2016-09-26T09:33:00.0Z") # period end
 
         # define time series files path
-        files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/picked"
+        files_path = "~/Dropbox/Research/Alaska/build_templates/picked"
 
         # bandpass filter from 2-8 Hz
         filter = True
@@ -325,7 +325,7 @@ def plot_Time_Series_And_Spectrogram(doi, doi_end, files_path, filter=False,
         doi_end = doi + 17
 
         # define time series files path
-        files_path = "/Users/human/Desktop/RR_plot"
+        files_path = "~/Desktop/RR_plot"
 
         # bandpass filter from 2-8 Hz
         filter = False
@@ -493,8 +493,8 @@ def plot_Time_Series(doi, doi_end, files_path, filter=False, bandpass=[],
         # doi_end = UTCDateTime("2016-09-26T09:30:00.0Z") # period end
 
         # define time series files path
-        # files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/picked"
-        files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/2016-09-26"
+        # files_path = "~/Dropbox/Research/Alaska/build_templates/picked"
+        files_path = "~/Dropbox/Research/Alaska/build_templates/2016-09-26"
 
         # bandpass filter from 1-15 Hz
         filter = True
@@ -679,7 +679,7 @@ def plot_party_detections(party, detection_files_path, filter=True,
             infile.close()
 
             # define path of files from detection
-            detection_files_path = "/Users/human/ak_data/inner"
+            detection_files_path = "~/ak_data/inner"
 
             # set snr threshold and cull the party detections
             from lfe_finder import cull_detections
@@ -1260,7 +1260,7 @@ def plot_event_picks(event, plot_curvature=False):
         phase_station = f"{station_components[0]}" \
                         f"..{station_components[1]}"
         # trace_file_prefix = '/Volumes/newton_6TB/RR_MSEED/'
-        trace_file_prefix = '/Users/human/Desktop/RR_MSEED/'
+        trace_file_prefix = '~/Desktop/RR_MSEED/'
         trace_file_path = f"5A.{phase_station}." \
                           f"{phase_time.year}-" \
                           f"{phase_time.month:02}-" \
@@ -1710,9 +1710,9 @@ def visualize_roughness(filename, log=False):
     Example:
         # define the file containing the point cloud and roughness calculations
         #    test file
-        # filename = '/Users/human/Dropbox/Research/Rattlesnake_Ridge/data/lidar/roughness_test.csv'
+        # filename = '~/Dropbox/Research/Rattlesnake_Ridge/data/lidar/roughness_test.csv'
         #    full file
-        filename = '/Users/human/Dropbox/Research/Rattlesnake_Ridge/data/lidar/roughness_0.05-10.0.csv'
+        filename = '~/Dropbox/Research/Rattlesnake_Ridge/data/lidar/roughness_0.05-10.0.csv'
         visualize_roughness(filename, log=False)
 
     """

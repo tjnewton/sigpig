@@ -46,7 +46,7 @@ def picks_to_nonlinloc(marker_file_path, waveform_files_path):
         # define the path to the snuffler-format marker file containing picks
         marker_file_path = "event_picks.mrkr"
         # define the path to the directory containing waveform files
-        waveform_files_path = "/Users/human/Desktop/RR_MSEED"
+        waveform_files_path = "~/Desktop/RR_MSEED"
 
         picks_to_nonlinloc(marker_file_path, waveform_files_path)
     """
@@ -185,42 +185,42 @@ def process_nll_hypocenters(file_path):
     file for plotting via GMT.
 
     Example:
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45/loc/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55/loc/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65/loc/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75/loc/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75/loc/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.5-0.65/loc/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.4-0.55/loc/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_newPicks/loc/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_newPicks/relocated/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks/relocated/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks/loc/RR.sum.grid0.loc.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.5-0.65_214Picks/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.4-0.55_214Picks/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.04/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.1/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.25/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.75/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5_amp/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.04_amp/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5_amp_scale/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.5_amp_scale/loc/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.75_amp_scale/loc/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.25_amp_scale/loc/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.1_amp_scale/loc/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.04_amp_scale/loc/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale/loc/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65_214Picks_amp_scale/loc/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55_214Picks_amp_scale/loc/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45_214Picks_amp_scale/loc/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_ssst/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65_214Picks_amp_scale_ssst/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55_214Picks_amp_scale_ssst/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45_214Picks_amp_scale_ssst/relocated/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_syn/loc/RR.hyp"
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_ssst_syn/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45/loc/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55/loc/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65/loc/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75/loc/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75/loc/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.5-0.65/loc/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.4-0.55/loc/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_newPicks/loc/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_newPicks/relocated/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks/relocated/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks/loc/RR.sum.grid0.loc.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.5-0.65_214Picks/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.4-0.55_214Picks/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.04/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.1/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.25/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.75/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5_amp/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.04_amp/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5_amp_scale/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.5_amp_scale/loc/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.75_amp_scale/loc/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.25_amp_scale/loc/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.1_amp_scale/loc/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.04_amp_scale/loc/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale/loc/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65_214Picks_amp_scale/loc/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55_214Picks_amp_scale/loc/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45_214Picks_amp_scale/loc/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_ssst/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65_214Picks_amp_scale_ssst/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55_214Picks_amp_scale_ssst/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45_214Picks_amp_scale_ssst/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_syn/loc/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_ssst_syn/relocated/RR.hyp"
         process_nll_hypocenters(file_path)
 
         # then plot with gmt/RR_events_plot.sh
@@ -307,7 +307,7 @@ def extract_nll_locations(file_path):
 
     Example:
         # specify the path to the summed location file (containing SCATTER lines)
-        file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75/relocated/RR.hyp"
+        file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75/relocated/RR.hyp"
         # get event pdfs and hypocenters via this function
         pdfs, hypocenters = extract_nll_locations(file_path)
     """
@@ -408,42 +408,42 @@ def location_pdfs_to_grid(pdfs, project_name):
 
         Example:
             # specify the path to the summed location file (containing SCATTER lines)
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75/relocated/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.5-0.65/relocated/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.4-0.55/relocated/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75/loc/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65/loc/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55/loc/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45/loc/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_newPicks/relocated/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.5-0.65_newPicks/relocated/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.4-0.55_newPicks/relocated/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks/relocated/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.5-0.65_214Picks/relocated/RR.hyp"
-            # file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.4-0.55_214Picks/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.04/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.1/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.25/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.75/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5_amp/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.04_amp/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5_amp_scale/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.5_amp_scale/loc/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.75_amp_scale/loc/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.25_amp_scale/loc/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.1_amp_scale/loc/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.04_amp_scale/loc/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale/loc/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65_214Picks_amp_scale/loc/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55_214Picks_amp_scale/loc/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45_214Picks_amp_scale/loc/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_ssst/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65_214Picks_amp_scale_ssst/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55_214Picks_amp_scale_ssst/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45_214Picks_amp_scale_ssst/relocated/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_syn/loc/RR.hyp"
-            file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_ssst_syn/relocated/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75/relocated/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.5-0.65/relocated/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.4-0.55/relocated/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75/loc/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65/loc/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55/loc/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45/loc/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_newPicks/relocated/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.5-0.65_newPicks/relocated/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.4-0.55_newPicks/relocated/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks/relocated/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.5-0.65_214Picks/relocated/RR.hyp"
+            # file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.4-0.55_214Picks/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.04/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.1/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.25/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.75/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5_amp/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.04_amp/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_ssst-coh_rr_0.6-0.75_214Picks_OSOS_0.5_amp_scale/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.5_amp_scale/loc/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.75_amp_scale/loc/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.25_amp_scale/loc/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.1_amp_scale/loc/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_OSOS_0.04_amp_scale/loc/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale/loc/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65_214Picks_amp_scale/loc/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55_214Picks_amp_scale/loc/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45_214Picks_amp_scale/loc/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_ssst/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.5-0.65_214Picks_amp_scale_ssst/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.4-0.55_214Picks_amp_scale_ssst/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.3-0.45_214Picks_amp_scale_ssst/relocated/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_syn/loc/RR.hyp"
+            file_path = "~/Dropbox/Research/Rattlesnake_Ridge/nlloc_rr_0.6-0.75_214Picks_amp_scale_ssst_syn/relocated/RR.hyp"
             pdfs, hypocenters = extract_nll_locations(file_path)
             project_name = "Rattlesnake Ridge"
             location_pdfs_to_grid(pdfs, project_name)
@@ -453,7 +453,7 @@ def location_pdfs_to_grid(pdfs, project_name):
 
     if project_name == "Rattlesnake Ridge":
         # load arrays from raster file
-        raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+        raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
 
         # expanded spatial limits for plotting NLL results in GMT
         x_limits = [694.10, 694.50]
@@ -741,7 +741,7 @@ def generate_amplitude_station_file():
 
     # get station elevations from DEM rather than using native GPS
     # elevations
-    raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+    raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
     for station in station_locations.keys():
         elevation = elevations_from_raster(raster_file,
                                        [station_locations[station][1]],
@@ -801,7 +801,7 @@ def locate(refstaid,staids,statts):
     # calculate travel time difference relative to reference station
     ind=np.where(staids==str(refstaid))[0][0]
     stadts=statts-statts[ind]
-    file='/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/tts_'+str(refstaid)+'.pkl'
+    file='~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/tts_'+str(refstaid)+'.pkl'
     #print(file)
     with open(file, 'rb') as f:
         reftts = pickle.load(f)
@@ -809,7 +809,7 @@ def locate(refstaid,staids,statts):
     for ii in range(len(staids)):
         #print(ii)
         if refstaid != staids[ii]:
-            file='/Users/human/Dropbox/Research/Rattlesnake_Ridge' \
+            file='~/Dropbox/Research/Rattlesnake_Ridge' \
                  '/amplitude_locations/ray_tracing/tts_'+str(staids[ii])+'.pkl'
             with open(file, 'rb') as f:
                 tts = pickle.load(f)
@@ -846,13 +846,13 @@ def amplocate(staids,ampfacs,staamps,de,dn,dz,A0,dists, weight=2,
     residuals=np.zeros((len(de),len(dn),len(dz),len(A0)))
     for ii in range(len(staids)):
         if dijkstra==1:
-            file='/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/dists_'+str(staids[ii])+'.pkl'
-            # file='/Users/human/Dropbox/Research/Rattlesnake_Ridge' \
+            file='~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/dists_'+str(staids[ii])+'.pkl'
+            # file='~/Dropbox/Research/Rattlesnake_Ridge' \
             #      '/amplitude_locations/ray_tracing' \
             #      '/amandas_old_files/dijkstra_dists_'+str(staids[ii])+'.pkl'
 
         else:
-            file='/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/dists_'+str(staids[ii])+'.pkl'
+            file='~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/dists_'+str(staids[ii])+'.pkl'
         with open(file, 'rb') as f:
             r = pickle.load(f)
         for jj in range(len(A0)):
@@ -862,10 +862,10 @@ def amplocate(staids,ampfacs,staamps,de,dn,dz,A0,dists, weight=2,
     minind = np.unravel_index(np.argmin(residuals, axis=None), residuals.shape)
     predamps=np.zeros(len(staids))
     for ii in range(len(staids)):
-        # file='/Users/human/Dropbox/Research/Rattlesnake_Ridge' \
+        # file='~/Dropbox/Research/Rattlesnake_Ridge' \
         #      '/amplitude_locations/ray_tracing' \
         #      '/amandas_old_files/dists_'+str(staids[ii])+'.pkl'
-        file='/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/dists_'+str(staids[ii])+'.pkl'
+        file='~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/dists_'+str(staids[ii])+'.pkl'
         with open(file, 'rb') as f:
             r = pickle.load(f)
         r=r[minind[0],minind[1],minind[2]]
@@ -897,11 +897,11 @@ def fakequake(x,y,z,A0,staids):
     dts=np.zeros(len(staids))
     damps=np.zeros(len(staids))
     for ii in range(len(staids)):
-        file='/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/tts_'+str(staids[ii])+'.pkl'
+        file='~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/tts_'+str(staids[ii])+'.pkl'
         with open(file, 'rb') as f:
             tts = pickle.load(f)
         dts[ii]=tts[xind,yind,zind]
-        file='/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/dists_'+str(staids[ii])+'.pkl'
+        file='~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/ray_tracing/dists_'+str(staids[ii])+'.pkl'
         with open(file, 'rb') as f:
             dists = pickle.load(f)
         r=dists[xind,yind,zind]
@@ -962,7 +962,7 @@ def plot_fits(ampinputs,err,staamps,predamps,weights):
 
 
 def get_coords():
-    file='/Users/human/Dropbox/Research/Rattlesnake_Ridge/stingray_rr' \
+    file='~/Dropbox/Research/Rattlesnake_Ridge/stingray_rr' \
          '/srOutput/0.6-0.75/srRays_38_2.mat'
     sta=sio.loadmat(file) # this doesn't work for v7.3 mat files
 
@@ -1038,10 +1038,10 @@ def process_data(st,reft):
         # response.networks[0].stations[0].channels[0].location_code = \
         #     tr.stats.location
         if tr.stats.network == 'UW':
-            invfile = '/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/resp/RESP.' + tr.stats.station + '.' + \
+            invfile = '~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/resp/RESP.' + tr.stats.station + '.' + \
                       tr.stats.network + '..' + tr.stats.channel
         else:
-            invfile = '/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/resp/RESP.' + tr.stats.network + '.' + \
+            invfile = '~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/resp/RESP.' + tr.stats.network + '.' + \
                       tr.stats.station + '..' + tr.stats.channel
 
         inv = read_inventory(path_or_file_object=invfile, format="RESP")
@@ -1156,7 +1156,7 @@ def dists_from_srrays():
                                 (z0 + z) - staz) ** 2)
                     dists[jj, kk, ll] = r
                     # amps[kk,jj,ll]=A0*np.exp(-B*r)/r
-        file = f'/Users/human/Dropbox/Research/Rattlesnake_Ridge' \
+        file = f'~/Dropbox/Research/Rattlesnake_Ridge' \
                f'/amplitude_locations/ray_tracing/dists_{stas.iloc[ii]["station"]}.pkl'
         with open(file, 'wb') as f:
             pickle.dump(dists, f)
@@ -1222,10 +1222,10 @@ def dijkstra_dists_from_srrays(plot=False):
 
     if isinstance(staid, str):
         stingray_id = "10" + str(staid[4])
-        file = '/Users/human/Dropbox/Research/Rattlesnake_Ridge/stingray_rr' \
+        file = '~/Dropbox/Research/Rattlesnake_Ridge/stingray_rr' \
                '/srOutput/0.6-0.75/srRays_' + stingray_id + '_2.mat'
     else:
-        file = '/Users/human/Dropbox/Research/Rattlesnake_Ridge/stingray_rr' \
+        file = '~/Dropbox/Research/Rattlesnake_Ridge/stingray_rr' \
                '/srOutput/0.6-0.75/srRays_' + str(staid) + '_2.mat'
 
     refsta = sio.loadmat(file)
@@ -1294,7 +1294,7 @@ def dijkstra_dists_from_srrays(plot=False):
             dds[a, b, c] = d
 
     # save results to a pickle file
-    file = f'/Users/human/Dropbox/Research/Rattlesnake_Ridge' \
+    file = f'~/Dropbox/Research/Rattlesnake_Ridge' \
            f'/amplitude_locations/ray_tracing/dists_{staid}.pkl'
     with open(file, 'wb') as f:
         pickle.dump(dds, f)
@@ -1337,10 +1337,10 @@ def srrays_to_pickle():
         print(refstaid)
         if refstaid[:4] == "UGAP":
             stingray_id = "10" + str(refstaid[4])
-            file = '/Users/human/Dropbox/Research/Rattlesnake_Ridge/stingray_rr' \
+            file = '~/Dropbox/Research/Rattlesnake_Ridge/stingray_rr' \
                    '/srOutput/OSOS_0.5/srRays_' + stingray_id + '_2.mat'
         else:
-            file = '/Users/human/Dropbox/Research/Rattlesnake_Ridge/stingray_rr' \
+            file = '~/Dropbox/Research/Rattlesnake_Ridge/stingray_rr' \
                    '/srOutput/OSOS_0.5/srRays_' + str(refstaid) + '_2.mat'
         refsta = sio.loadmat(file)
         # reftts=np.empty((151,251,76))
@@ -1349,7 +1349,7 @@ def srrays_to_pickle():
         # # why is the depth grid truncated?
         # reftts=reftts[:,:,:40]
 
-        with open('/Users/human/Dropbox/Research/Rattlesnake_Ridge'
+        with open('~/Dropbox/Research/Rattlesnake_Ridge'
                   '/amplitude_locations/ray_tracing/tts_' + str(
             refstaid) + '.pkl', 'wb') as f:
             pickle.dump(reftts, f)
@@ -1357,7 +1357,7 @@ def srrays_to_pickle():
         # # get dijkstra distances
         # refprec = refsta['srRays']['iprec'][0][0]
         #
-        # with open('/Users/human/Dropbox/Research/Rattlesnake_Ridge'
+        # with open('~/Dropbox/Research/Rattlesnake_Ridge'
         #           '/amplitude_locations/ray_tracing/dijkstra_dists_' + str(
         #     refstaid) + '.pkl', 'wb') as f:
         #     pickle.dump(refprec, f)
@@ -1401,7 +1401,7 @@ def amplitude_locations():
     for sta in stas['station'].values:
         #
 
-        file = '/Users/human/Desktop/RR_MSEED/5A.' + str(
+        file = '~/Desktop/RR_MSEED/5A.' + str(
             sta) + '..DP1.2018-' + str(date.month).zfill(2) + '-' + str(
             date.day).zfill(2) + 'T00.00.00.ms'
         print(file)
@@ -1409,7 +1409,7 @@ def amplitude_locations():
             st += read(file)
         except:
             try:
-                file = '/Users/human/Desktop/RR_MSEED/5A.' + str(
+                file = '~/Desktop/RR_MSEED/5A.' + str(
                     sta) + '..EHN.2018-' + str(date.month).zfill(
                     2) + '-' + str(
                     date.day).zfill(2) + 'T00.00.00.ms'

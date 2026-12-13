@@ -55,7 +55,7 @@ doi = UTCDateTime("2016-09-26T09:28:00.0Z") # period start
 doi_end = UTCDateTime("2016-09-26T09:30:00.0Z") # period end
 
 # define time series files path
-files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/picked"
+files_path = "~/Dropbox/Research/Alaska/build_templates/picked"
 
 # bandpass filter from 1-15 Hz
 filter = True
@@ -101,14 +101,14 @@ fig = multi_spectra(stream)
 ### sigpig.core.lidar processes lidar data:  
 3D point cloud plotting  
 ```
-filename = "/Users/human/Dropbox/Programs/lidar/RR_2019_10cm_NAD83_UTMz10.laz"
+filename = "~/Dropbox/Programs/lidar/RR_2019_10cm_NAD83_UTMz10.laz"
 v = visualize_Point_Cloud(filename)
 ```
 ![](doc/images/point_cloud.png?raw=true)
 
 Retrieve elevations from raster at specified points    
 ```
-raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
 longitudes = [-120.480, -120.480]
 latitudes = [46.538, 46.519]
 
@@ -118,7 +118,7 @@ elevations = elevations_from_raster(raster_file, longitudes, latitudes)
 
 Query raster on a grid    
 ```
-raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
 # define limits of grid
 x_limits = [694.15, 694.45]
 y_limits = [5155.40, 5155.90]
@@ -138,7 +138,7 @@ template_length = 16.0
 template_prepick = 0.5
 
 # build stream of all station files for templates
-files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/2016-09-26"
+files_path = "~/Dropbox/Research/Alaska/build_templates/2016-09-26"
 doi = UTCDateTime("2016-09-26T00:00:00.0Z")
 template_files = glob.glob(f"{files_path}/*.{doi.year}-{doi.month:02}"
 			      f"-{doi.day:02}.ms")

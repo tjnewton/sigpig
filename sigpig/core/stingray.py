@@ -62,7 +62,7 @@ def stingray_setup(project_name: str, date: UTCDateTime):
             condict['carve'] = {}
             condict['carve']['buffer'] = 0.2 # was 2
             condict['carve']['zvalue'] = [[]] # was [2]
-            savemat("/Users/human/git/sigpig/sigpig/stingray/srInput"
+            savemat("~/git/sigpig/sigpig/stingray/srInput"
                     "/srControl_TN.mat",
                 {'srControl': condict})
 
@@ -84,7 +84,7 @@ def stingray_setup(project_name: str, date: UTCDateTime):
             geodict['rotation'] = 0.0
 
             savemat(
-                "/Users/human/git/sigpig/sigpig/stingray/srInput/srGeometry_TN"
+                "~/git/sigpig/sigpig/stingray/srInput/srGeometry_TN"
                 ".mat",
                 {'srGeometry': geodict})
 
@@ -103,7 +103,7 @@ def stingray_setup(project_name: str, date: UTCDateTime):
 
             # get station elevations from DEM rather than using native GPS
             # elevations
-            raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+            raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
             for station in station_locations.keys():
                 elevation = elevations_from_raster(raster_file,
                                                [station_locations[station][1]],
@@ -158,7 +158,7 @@ def stingray_setup(project_name: str, date: UTCDateTime):
 
             # save dict as mat file
             savemat(
-                "/Users/human/git/sigpig/sigpig/stingray/srInput/srStation_TN"
+                "~/git/sigpig/sigpig/stingray/srInput/srStation_TN"
                 ".mat",
                 {'srStation': dfdict})
 
@@ -185,7 +185,7 @@ def stingray_setup(project_name: str, date: UTCDateTime):
             # FIXME:
 
             eqdf = pd.read_csv(
-                "/Users/human/Dropbox/Programs/stingray/projects/rattlesnake_ridge/earthquakes.csv")
+                "~/Dropbox/Programs/stingray/projects/rattlesnake_ridge/earthquakes.csv")
 
             datetimes = pd.to_datetime(eqdf['DateTime'])
             origins = np.zeros((len(eqdf), 1))
@@ -203,7 +203,7 @@ def stingray_setup(project_name: str, date: UTCDateTime):
             eqdict['depth'] = eqdf['Depth'].values.reshape(len(eqdf), 1)
             eqdict['datum'] = np.zeros((len(eqdf), 1))
             savemat(
-                "/Users/human/git/sigpig/sigpig/stingray/srInput/srEvent_TN"
+                "~/git/sigpig/sigpig/stingray/srInput/srEvent_TN"
                 ".mat",
                 {'srEvent': eqdict})
 
@@ -229,7 +229,7 @@ def stingray_setup(project_name: str, date: UTCDateTime):
             nz = int(maxdep // dz + 1)
 
             # load the velocity model
-            # velmod = pd.read_csv("/Users/human/git/sigpig/sigpig/stingray/m-files/vels.txt", delim_whitespace=True)
+            # velmod = pd.read_csv("~/git/sigpig/sigpig/stingray/m-files/vels.txt", delim_whitespace=True)
 
             # define a slowness factor to multipy onslide slowness by
             # 25 for 1/25-velocity on-slide
@@ -325,7 +325,7 @@ def stingray_setup(project_name: str, date: UTCDateTime):
             modeldict['S'] = {}
             modeldict['S']['u'] = [] # modeldict['S']['u'] = Smod
             savemat(
-                "/Users/human/git/sigpig/sigpig/stingray/srInput/srModel_" + str(
+                "~/git/sigpig/sigpig/stingray/srInput/srModel_" + str(
                     int(1000 * dz)) + "m_0.6-0.75_TN.mat",
                 {'srModel':modeldict})
 
@@ -349,7 +349,7 @@ def elevation_map_from_arrays(project_name, UTM=False, write=True):
     """
     if project_name == "Rattlesnake Ridge":
         # load arrays from raster file
-        raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+        raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
 
         if UTM:
             # doug's limits
@@ -401,7 +401,7 @@ def elevation_map_from_arrays(project_name, UTM=False, write=True):
             elev_dict['header'] = elev_header
             elev_dict['data'] = np.rot90(elevation_grid, k=3)
 
-            savemat("/Users/human/git/sigpig/sigpig/stingray/srInput"
+            savemat("~/git/sigpig/sigpig/stingray/srInput"
                     "/srElevation_TN.mat",
                     {'srElevation': elev_dict})
 

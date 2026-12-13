@@ -602,7 +602,7 @@ def trim_Daily_Waveforms(project_Name: str, start_Time, end_Time, channels:
                     #            f"{channel}.{start_Time.year}-" \
                     #            f"{start_Time.month:02}-{start_Time.day:02}T00.00.00.ms"
                     # LOCAL LOCATION
-                    filepath = f"/Users/human/Desktop/RR_MSEED/5A.{station}.." \
+                    filepath = f"~/Desktop/RR_MSEED/5A.{station}.." \
                                f"{channel}.{start_Time.year}-" \
                                f"{start_Time.month:02}-{start_Time.day:02}T00.00.00.ms"
                     filepaths.append(filepath)
@@ -618,7 +618,7 @@ def trim_Daily_Waveforms(project_Name: str, start_Time, end_Time, channels:
 
     elif project_Name == "Alaska":
         # build stream of all station files for templates
-        files_path = "/Users/human/ak_data/inner"
+        files_path = "~/ak_data/inner"
         filepaths = []
         for channel in channels:
             filepaths += glob.glob(f"{files_path}/*.{channel}"
@@ -697,7 +697,7 @@ def process_gmap_file(filepath):
         }
 
     Example:
-        filepath = "/Users/human/Dropbox/Programs/stingray/projects/rattlesnake_ridge/gmap-stations.txt"
+        filepath = "~/Dropbox/Programs/stingray/projects/rattlesnake_ridge/gmap-stations.txt"
         location_dict = process_gmap_file(filepath)
     """
     # initialize a dict to store station information
@@ -821,7 +821,7 @@ def rattlesnake_Ridge_Station_Locations(date, format=None):
     #      : and equivalent for UGAP
     stations = project_stations("Rattlesnake Ridge", date)
     # get all station info from IRIS GMAP2 text file
-    filepath = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/stingray_rr" \
+    filepath = "~/Dropbox/Research/Rattlesnake_Ridge/stingray_rr" \
                "/gmap-stations.txt"
     loc_dict = process_gmap_file(filepath)
 
@@ -928,7 +928,7 @@ def dtm_to_grid(project_name, UTM=False, stingray_format=False):
 
     if project_name == "Rattlesnake Ridge":
         # load arrays from raster file
-        raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+        raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
 
         if UTM:
             if stingray_format:
@@ -981,7 +981,7 @@ def dtm_to_grid(project_name, UTM=False, stingray_format=False):
 
             elev_dict['data'] = np.rot90(elevation_grid, k=3)
 
-            savemat("/Users/human/git/sigpig/sigpig/stingray/srInput"
+            savemat("~/git/sigpig/sigpig/stingray/srInput"
                     "/srElevation_TN.mat",
                     {'srElevation': elev_dict})
         else:
@@ -1039,7 +1039,7 @@ def eqTransformer_Formatter(project_Name: str, start_Time, end_Time):
         for station in stations_channels:
             print(f" Processing {station}")
             # make directory based on station name
-            os.mkdir(f"/Users/human/Dropbox/Programs/eqt/rr/downloads_mseeds/{station}")
+            os.mkdir(f"~/Dropbox/Programs/eqt/rr/downloads_mseeds/{station}")
 
             for channel in stations_channels[station]:
                 filepath = f"/Volumes/newton_6TB/RR_MSEED/5A.{station}.." \
@@ -1079,7 +1079,7 @@ def eqTransformer_Formatter(project_Name: str, start_Time, end_Time):
                 end_Time_Stamp = f"{obspyStream[0].stats.endtime.year}{obspyStream[0].stats.endtime.month:02}{obspyStream[0].stats.endtime.day:02}T{obspyStream[0].stats.endtime.hour:02}{obspyStream[0].stats.endtime.minute:02}{obspyStream[0].stats.endtime.second:02}Z"
 
                 # writes to path
-                obspyStream.write(f"/Users/human/Dropbox/Programs/eqt"
+                obspyStream.write(f"~/Dropbox/Programs/eqt"
                                   f"/rr/downloads_mseeds/{station}/"
                                   f"{network}.{station}.."
                                   f"{channel}__{start_Time_Stamp}__"
@@ -1098,7 +1098,7 @@ def get_trace_properties(trace, pick_time, duration):
             # use *events* as returned by data.top_n_autopicked_events
 
             # define the file paths containing the autopicked .mrkr file
-            autopicked_file_path = "/Users/human/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
+            autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
             # define the desire number of events to get
             n = 500
             events = top_n_autopicked_events(autopicked_file_path, n)
@@ -1228,7 +1228,7 @@ def plot_trace_properties(trace, pick_time, duration, dy, d2y, curvature,
         # use *events* as returned by data.top_n_autopicked_events
 
         # define the file paths containing the autopicked .mrkr file
-        autopicked_file_path = "/Users/human/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
+        autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
         # define the desire number of events to get
         n = 500
         events = top_n_autopicked_events(autopicked_file_path, n)
@@ -1415,10 +1415,10 @@ def top_n_autopicked_events(autopicked_file_path, n):
 
     Example:
         # define the file paths containing the autopicked .mrkr file
-        # autopicked_file_path = "/Users/human/Dropbox/Programs/unet/autopicked_test.mrkr"
-        autopicked_file_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/res.mrkr"
-        # autopicked_file_path = "/Users/human/Dropbox/Programs/unet/autopicked_events_03_13-07_09_2018.mrkr"
-        autopicked_file_path = "/Users/human/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
+        # autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_test.mrkr"
+        autopicked_file_path = "~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/res.mrkr"
+        # autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13-07_09_2018.mrkr"
+        autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
         # define the desired number of events to get
         n = -1
         events = top_n_autopicked_events(autopicked_file_path, n)
@@ -1712,7 +1712,7 @@ def get_event_stream(event, filter=True):
 
     Example:
         # define the file paths containing the autopicked .mrkr file
-        autopicked_file_path = "/Users/human/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
+        autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
         # define the desired number of events to get
         n = 100
         events = top_n_autopicked_events(autopicked_file_path, n)
@@ -1754,7 +1754,7 @@ def get_event_stream(event, filter=True):
                         f"..{station_components[1]}"
 
         # trace_file_prefix = '/Volumes/newton_6TB/RR_MSEED/'
-        trace_file_prefix = '/Users/human/Desktop/RR_MSEED/'
+        trace_file_prefix = '~/Desktop/RR_MSEED/'
         trace_file_path = f"5A.{phase_station}." \
                           f"{phase_time.year}-" \
                           f"{phase_time.month:02}-" \
@@ -1790,7 +1790,7 @@ def get_network_stream(event):
 
     Example:
         # define the file paths containing the autopicked .mrkr file
-        autopicked_file_path = "/Users/human/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
+        autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
         # define the desired number of events to get
         n = 100
         events = top_n_autopicked_events(autopicked_file_path, n)
@@ -1826,7 +1826,7 @@ def get_network_stream(event):
         phase_station = f"{station}..{channel}"
 
         # trace_file_prefix = '/Volumes/newton_6TB/RR_MSEED/'
-        trace_file_prefix = '/Users/tyler/Desktop/RR_MSEED/'
+        trace_file_prefix = '~/Desktop/RR_MSEED/'
         trace_file_path = f"5A.{phase_station}." \
                           f"{phase_time.year}-" \
                           f"{phase_time.month:02}-" \
@@ -1865,7 +1865,7 @@ def events_dict_to_snuffler(events: dict):
 
     Example:
         # define the file paths containing the autopicked .mrkr file
-        autopicked_file_path = "/Users/tyler/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
+        autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
         # define the desired number of events to get
         n = 5004
         events = top_n_autopicked_events(autopicked_file_path, n)
@@ -1963,8 +1963,8 @@ def process_autopicked_events(autopicked_file_path, uncertainty_file_path):
     Example:
         # Define the file paths containing the autopicked .mrkr file and the
         # .mrkr file containing manually assigned uncertainties.
-        autopicked_file_path = "/Users/human/Dropbox/Programs/unet/autopicked_events_03_13-07_09_2018.mrkr"
-        uncertainty_file_path = "/Users/human/Dropbox/Programs/snuffler/214_loc_picks.mrkr"
+        autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13-07_09_2018.mrkr"
+        uncertainty_file_path = "~/Dropbox/Programs/snuffler/214_loc_picks.mrkr"
         process_autopicked_events(autopicked_file_path, uncertainty_file_path)
     """
     # get all events (n=-1) from autopicked file
@@ -2010,7 +2010,7 @@ def process_autopicked_events(autopicked_file_path, uncertainty_file_path):
                     phase_station = f"{station_components[1]}" \
                                     f"..{station_components[3]}"
                     # trace_file_prefix = '/Volumes/newton_6TB/RR_MSEED/'
-                    trace_file_prefix = '/Users/human/Desktop/RR_MSEED/'
+                    trace_file_prefix = '~/Desktop/RR_MSEED/'
                     trace_file_path = f"5A.{phase_station}." \
                                       f"{start_time.year}-" \
                                       f"{start_time.month:02}-" \
@@ -2264,8 +2264,8 @@ def instantaneous_frequency(trace, plots=0):
     Another example:
         # get inst. freqs. of events from busiest day of RRL experiment
         # first define the file paths containing the autopicked .mrkr file
-        autopicked_file_path = "/Users/human/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
-        autopicked_file_path = "/Users/human/Dropbox/Programs/unet/autopicked_events_05_17_2018.mrkr"
+        autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
+        autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_05_17_2018.mrkr"
 
         # define the desired number of events to get, -1 = all events
         n = -1
@@ -2516,8 +2516,8 @@ def inst_freq_plotting_files(locations_path, frequencies_path):
 
     Example:
         # define the path to the locations file and the frequencies dict pickle
-        locations_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/gmt/03_13_24115_A0-20/res_03_13_18_A0-20.locs"
-        frequencies_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/gmt/03_13_24115_A0-20/03_13_18_event_freqs_dict.pkl"
+        locations_path = "~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/gmt/03_13_24115_A0-20/res_03_13_18_A0-20.locs"
+        frequencies_path = "~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/gmt/03_13_24115_A0-20/03_13_18_event_freqs_dict.pkl"
 
         # generate the files
         inst_freq_plotting_files(locations_path, frequencies_path)
@@ -2589,8 +2589,8 @@ def compare_inst_freq_and_roughness(locations_path, frequencies_path,
 
     Example:
         # define the path to the locations file and the frequencies dict pickle
-        locations_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/gmt/03_13_24115_A0-20/res_03_13_18_A0-20.locs"
-        frequencies_path = "/Users/human/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/gmt/03_13_24115_A0-20/03_13_18_event_freqs_dict.pkl"
+        locations_path = "~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/gmt/03_13_24115_A0-20/res_03_13_18_A0-20.locs"
+        frequencies_path = "~/Dropbox/Research/Rattlesnake_Ridge/amplitude_locations/gmt/03_13_24115_A0-20/03_13_18_event_freqs_dict.pkl"
 
         # define the project latitude limits in UTM meters
         y_limits = [5155300, 5155990]
@@ -2843,7 +2843,7 @@ def roughness_binning(y_limits, y_spacing, roughness_radius, plot=False):
 
     """
     # load point cloud with geometry statistics from csv
-    roughness = pd.read_csv('/Users/human/Dropbox/Research/Rattlesnake_Ridge'
+    roughness = pd.read_csv('~/Dropbox/Research/Rattlesnake_Ridge'
                             '/data/lidar/roughness_0.05-10.0.csv')
 
     y_steps = (y_limits[1] - y_limits[0]) // y_spacing
@@ -2912,7 +2912,7 @@ def freq_binning(y_limits, y_spacing, roughness_radius, plot=False):
 
     """
     # load point cloud with geometry statistics from csv
-    roughness = pd.read_csv('/Users/human/Dropbox/Research/Rattlesnake_Ridge'
+    roughness = pd.read_csv('~/Dropbox/Research/Rattlesnake_Ridge'
                             '/data/lidar/roughness_0.05-10.0.csv')
 
     y_steps = (y_limits[1] - y_limits[0]) // y_spacing
@@ -2972,7 +2972,7 @@ def calculate_magnitude():
 
     """
     # define the file paths containing the autopicked .mrkr file
-    # autopicked_file_path = "/Users/tyler/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
+    # autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
     autopicked_file_path = "res_03-13.mrkr"
     # define the desired number of events to get
     n = -1
@@ -3039,7 +3039,7 @@ def calculate_amplitude():
 
         """
     # define the file paths containing the autopicked .mrkr file
-    # autopicked_file_path = "/Users/tyler/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
+    # autopicked_file_path = "~/Dropbox/Programs/unet/autopicked_events_03_13_2018.mrkr"
     autopicked_file_path = "res_03-13.mrkr"
     # define the desired number of events to get
     n = -1
@@ -3074,11 +3074,11 @@ def calculate_amplitude():
         for trace in stream:
             # apply instrument response correction, filtering, and detrending
             if trace.stats.network == 'UW':
-                invfile = '/Users/tyler/Dropbox/Research/Rattlesnake_Ridge' \
+                invfile = '~/Dropbox/Research/Rattlesnake_Ridge' \
                           '/amplitude_locations/resp/RESP.' + trace.stats.station + '.'\
                           + trace.stats.network + '..' + trace.stats.channel
             else:
-                invfile = '/Users/tyler/Dropbox/Research/Rattlesnake_Ridge' \
+                invfile = '~/Dropbox/Research/Rattlesnake_Ridge' \
                           '/amplitude_locations/resp/RESP.' + \
                           trace.stats.network + '.' + \
                           trace.stats.station + '..' + trace.stats.channel
