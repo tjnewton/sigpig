@@ -28,8 +28,8 @@ def visualize_Point_Cloud(filename):
     Visualizes a .laz pointcloud file using pptk viewer.
 
     Example:
-        filename = "/Users/human/Dropbox/Programs/lidar/RR_2019_10cm_NAD83_UTMz10.laz"
-        filename = '/Users/human/Downloads/datasetsA2/yakima_basin_2018/laz/46120E4313.laz'
+        filename = "~/Dropbox/Programs/lidar/RR_2019_10cm_NAD83_UTMz10.laz"
+        filename = '~/Downloads/datasetsA2/yakima_basin_2018/laz/46120E4313.laz'
         v = visualize_Point_Cloud(filename)
 
         # close point cloud viewer
@@ -55,7 +55,7 @@ def ingest_DEM(raster_file, output_file):
     # FIXME: this function is broken
 
     Example:
-        raster_file = '/Users/human/Dropbox/Programs/lidar/GeoTiff/rr_dem_1m/hdr.adf'
+        raster_file = '~/Dropbox/Programs/lidar/GeoTiff/rr_dem_1m/hdr.adf'
         output_file = 'classified.tiff'
         ingest_DEM(raster_file, output_file)
 
@@ -117,9 +117,9 @@ def arrays_from_raster(raster_file):
         latitudes: np.ndarray of longitudes in WGS84
 
     Example:
-        raster_file = '/Users/human/Dropbox/Programs/lidar/GeoTiff/rr_dem_1m/hdr.adf'
+        raster_file = '~/Dropbox/Programs/lidar/GeoTiff/rr_dem_1m/hdr.adf'
         # or
-        raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+        raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
 
         elevations, longitudes, latitudes = arrays_from_raster(raster_file)
     """
@@ -197,7 +197,7 @@ def elevations_from_arrays(elevations, longitudes, latitudes, query_points):
 
     Example:
         # first get numpy arrays from a raster file
-        raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+        raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
         elevations, longitudes, latitudes = arrays_from_raster(raster_file)
 
         # build list of point to query data at
@@ -235,7 +235,7 @@ def elevations_from_raster(raster_file, longitudes, latitudes):
         elevations: list of floats
 
     Example:
-        raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+        raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
         # longitudes = [-120.480, -120.480]
         # latitudes = [46.538, 46.519]
         longitudes = [-120.4706347915009, -120.46074932200101]
@@ -246,8 +246,8 @@ def elevations_from_raster(raster_file, longitudes, latitudes):
 
     Another example:
         # get Rattlesnake Ridge station locations from raster in UTM meters
-        # raster_file = '/Users/human/Dropbox/Programs/lidar/GeoTiff/rr_dem_1m/hdr.adf'
-        raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+        # raster_file = '~/Dropbox/Programs/lidar/GeoTiff/rr_dem_1m/hdr.adf'
+        raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
 
         # get the geophone-derived station locatons based on the date
         date = UTCDateTime("2018-03-16T00:04:00.0Z")
@@ -358,7 +358,7 @@ def grids_from_raster(raster_file, x_limits, y_limits, plot=False, UTM=False):
         elevation_grid: list of lists of floats
 
     Example:
-        raster_file = '/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
+        raster_file = '~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif'
         x_limits = [-120.480, -120.462]
         y_limits = [46.519, 46.538]
 
@@ -366,7 +366,7 @@ def grids_from_raster(raster_file, x_limits, y_limits, plot=False, UTM=False):
         longitude_grid, latitude_grid, elevation_grid = grids_from_raster(raster_file, x_limits, y_limits)
     """
     # set dataset resolution
-    if raster_file == '/Users/human/Dropbox/Programs/lidar' \
+    if raster_file == '~/Dropbox/Programs/lidar' \
                       '/yakima_basin_2018_dtm_43.tif':
         if not UTM:
             # spatial resolution at which data was sampled
@@ -468,7 +468,7 @@ def plot_tiff(tiff_file):
     # FIXME: this function is broken
 
     Example:
-        tiff_file = "/Users/human/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif"
+        tiff_file = "~/Dropbox/Programs/lidar/yakima_basin_2018_dtm_43.tif"
         plot_tiff(tiff_file)
 
     """

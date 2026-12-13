@@ -908,9 +908,9 @@ def make_Templates(templates, template_files, station_dict, template_length,
                      "MCR3    3.000  1       P\n",
                      "N25K    3.500  1       P\n"]
         template_files = [
-        "/Users/human/Dropbox/Research/Alaska/build_templates/subset_stations/AV.WASW.SHZ.2016-09-26.ms",
-        "/Users/human/Dropbox/Research/Alaska/build_templates/subset_stations/YG.MCR3.BHZ.2016-09-26.ms",
-        "/Users/human/Dropbox/Research/Alaska/build_templates/subset_stations/TA.N25K.BHZ.2016-09-26.ms"]
+        "~/Dropbox/Research/Alaska/build_templates/subset_stations/AV.WASW.SHZ.2016-09-26.ms",
+        "~/Dropbox/Research/Alaska/build_templates/subset_stations/YG.MCR3.BHZ.2016-09-26.ms",
+        "~/Dropbox/Research/Alaska/build_templates/subset_stations/TA.N25K.BHZ.2016-09-26.ms"]
 
         station_dict = {"WASW": {"network": "AV", "channel": "SHZ"},
                     "MCR3": {"network": "YG", "channel": "BHZ"},
@@ -1030,11 +1030,11 @@ def detect_signals(templates, template_files, station_dict, template_length,
         template_prepick = 0.5
 
         # build stream of all station files for templates
-        files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/N25K"
+        files_path = "~/Dropbox/Research/Alaska/build_templates/N25K"
         template_files = glob.glob(f"{files_path}/*.ms")
 
         # define path of files for detection
-        detection_files_path = "/Users/human/ak_data/inner"
+        detection_files_path = "~/ak_data/inner"
         # define dates of interest
         # # this takes 18h 13m for 1 template of N25K across inner stations
         # #          abs.25: 1218
@@ -1091,7 +1091,7 @@ def detect_signals(templates, template_files, station_dict, template_length,
 		doi = detection_time - 10
 		doi_end = doi + 30
 		# define time series files path
-		files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/N25K"
+		files_path = "~/Dropbox/Research/Alaska/build_templates/N25K"
 		# bandpass filter from 1-15 Hz
 		filter = True
 		bandpass = [1, 15]
@@ -1112,7 +1112,7 @@ def detect_signals(templates, template_files, station_dict, template_length,
         template_prepick = 0.5
 
         # build stream of all station files for templates
-        files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/2016-09-26"
+        files_path = "~/Dropbox/Research/Alaska/build_templates/2016-09-26"
         doi = UTCDateTime("2016-09-26T00:00:00.0Z")
         template_files = glob.glob(f"{files_path}/*.{doi.year}-{doi.month:02}"
                                       f"-{doi.day:02}.ms")
@@ -1317,7 +1317,7 @@ def cull_detections(party, detection_files_path, snr_threshold, main_trace):
         infile.close()
 
         # define path of files from detection
-        detection_files_path = "/Users/human/ak_data/inner"
+        detection_files_path = "~/ak_data/inner"
 
         # set snr threshold and cull the party detections
         snr_threshold = [3.0, 8.0]
@@ -1685,7 +1685,7 @@ def old_stack_template_detections(party, streams_path, main_trace,
         main_trace = ("TA", "N25K", "BHN")
 
         # define path of files for detection
-        streams_path = "/Users/human/ak_data/inner"
+        streams_path = "~/ak_data/inner"
 
         # load party object from file
         party_file = 'party_06_15_2016_to_08_12_2018_MAD8.pkl'
@@ -2435,7 +2435,7 @@ def stack_template_detections(party, streams_path, main_trace,
         main_trace = ("TA", "N25K", "BHN")
 
         # define path of files for detection
-        streams_path = "/Users/human/ak_data/inner"
+        streams_path = "~/ak_data/inner"
 
         # load party object from file
         party_file = 'party_06_15_2016_to_08_12_2018_MAD8.pkl'
@@ -3213,9 +3213,9 @@ def inspect_template(template_date, main_trace, streams_path, filter):
         main_trace = ("AV", "WASW", "SHZ")
 
         # define path of files for template and detections
-        streams_path = "/Users/human/ak_data/inner"
-        streams_path = "/Users/human/Desktop/2017-11-27"
-        # streams_path = "/Users/human/Dropbox/Research/Alaska/build_templates/picked"
+        streams_path = "~/ak_data/inner"
+        streams_path = "~/Desktop/2017-11-27"
+        # streams_path = "~/Dropbox/Research/Alaska/build_templates/picked"
 
         # generate the figures and time series file
         inspect_template(template_date, main_trace, streams_path, filter=True)
@@ -3678,16 +3678,16 @@ def find_LFEs(templates, template_files, station_dict, template_length,
 
 
         # build stream of all station files for templates
-        # files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/WASW"
-        # files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/N25K"
-        # files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/MCR2"
-        files_path = "/Users/human/Dropbox/Research/Alaska/build_templates/picked"
-        # files_path = "/Users/human/Desktop/2017-11-27"
+        # files_path = "~/Dropbox/Research/Alaska/build_templates/WASW"
+        # files_path = "~/Dropbox/Research/Alaska/build_templates/N25K"
+        # files_path = "~/Dropbox/Research/Alaska/build_templates/MCR2"
+        files_path = "~/Dropbox/Research/Alaska/build_templates/picked"
+        # files_path = "~/Desktop/2017-11-27"
 
         # get all relevant files that contain the template time series
         template_files = glob.glob(f"{files_path}/*.ms")
         # define path of files for detection
-        detection_files_path = "/Users/human/ak_data/inner"
+        detection_files_path = "~/ak_data/inner"
 
         # define dates of interest
         # start_date = UTCDateTime("2016-06-15T00:00:00.0Z")

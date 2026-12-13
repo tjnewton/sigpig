@@ -321,18 +321,18 @@ def interface_Fliter(dataset, boundary: str, distance_From_Boundary: float, dept
     # Use a faster distance calculation like: https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.NearestNDInterpolator.html#scipy.interpolate.NearestNDInterpolator
     if boundary == "Ryukyu":
         SLAB_DATA = np.genfromtxt(
-            '/Users/human/Dropbox/Programs/slabInspector/slab_models/slab2/Ryukyu/ryu_slab2_dep_02.26.18.xyz',
+            '~/Dropbox/Programs/slabInspector/slab_models/slab2/Ryukyu/ryu_slab2_dep_02.26.18.xyz',
             delimiter=',')
         SLAB_MASK = np.genfromtxt(
-            '/Users/human/Dropbox/Programs/slabInspector/slab_models/slab2/Ryukyu/ryu_slab2_clp_02.26.18.csv',
+            '~/Dropbox/Programs/slabInspector/slab_models/slab2/Ryukyu/ryu_slab2_clp_02.26.18.csv',
             delimiter=',')
 
     elif boundary == "Cascadia":
         SLAB_DATA = np.genfromtxt(
-            '/Users/human/Dropbox/Programs/slabInspector/slab_models/slab2/Cascadia/cas_slab2_dep_02.24.18.xyz',
+            '~/Dropbox/Programs/slabInspector/slab_models/slab2/Cascadia/cas_slab2_dep_02.24.18.xyz',
             delimiter=',')
         SLAB_MASK = np.genfromtxt(
-            '/Users/human/Dropbox/Programs/slabInspector/slab_models/slab2/Cascadia/cas_slab2_clp_02.24.18.csv',
+            '~/Dropbox/Programs/slabInspector/slab_models/slab2/Cascadia/cas_slab2_clp_02.24.18.csv',
             delimiter=',')
 
     # remove NaNs
@@ -410,7 +410,7 @@ def interface_Fliter(dataset, boundary: str, distance_From_Boundary: float, dept
         if dataset == "NIED_XYZ_DATA":
             # load dataset
             dataset = np.genfromtxt(
-                '/Users/human/Dropbox/Research/Nankai_Stress/NIED_declustered_catalog/dataset_S1.csv', delimiter=',')
+                '~/Dropbox/Research/Nankai_Stress/NIED_declustered_catalog/dataset_S1.csv', delimiter=',')
             dataset = np.array(
                 [[dataset[i][2], dataset[i][1], dataset[i][3],
                            dataset[i][4], dataset[i][5], dataset[i][6]] for i in range(1, len(dataset))])

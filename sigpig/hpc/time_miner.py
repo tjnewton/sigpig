@@ -246,7 +246,7 @@ def find_Picking_Windows(filepaths: list, detection_Parameters:
 
         # define the station name and channel from filepath
         # my filepaths look like the following:
-        # /Users/human/Desktop/RR_MSEED/5A.27..DP1.2018-03-13T00.00.00.ms
+        # ~/Desktop/RR_MSEED/5A.27..DP1.2018-03-13T00.00.00.ms
         # so I extract the station from the filename.
         # First, isolate the filename from the filepath (assuming filename
         # doesn't contain /)
@@ -285,10 +285,10 @@ def find_Picking_Windows(filepaths: list, detection_Parameters:
             if response:
                 if period_Trace.stats.network =="UW":
                     invfile = \
-                        '/Users/human/git/noisepicker-private/resps/RESP.' + period_Trace.stats.station \
+                        '~/git/noisepicker-private/resps/RESP.' + period_Trace.stats.station \
                               + '.' + period_Trace.stats.network + '..' + period_Trace.stats.channel
                 else:
-                    invfile = '/Users/human/git/noisepicker-private/resps/RESP.' + period_Trace.stats.network \
+                    invfile = '~/git/noisepicker-private/resps/RESP.' + period_Trace.stats.network \
                               + '.' + period_Trace.stats.station + '..' + period_Trace.stats.channel
                 inv = read_inventory(path_or_file_object=invfile, format='RESP')
                 period_Trace.remove_response(inventory=inv, output='VEL', plot=False)
@@ -779,7 +779,7 @@ def trim_Daily_Waveforms(project_Name: str, start_Time, end_Time, channels:
         start_Time_Stamp = str(obspyStream[0].stats.starttime)[
                            :19].replace(":", ".")
         # writes to project path
-        obspyStream.write(f"/Users/human/Dropbox/Programs/unet/waveforms/"
+        obspyStream.write(f"~/Dropbox/Programs/unet/waveforms/"
                           f"{start_Time_Stamp}.ms", format="MSEED")
 
     return obspyStream
@@ -1874,7 +1874,7 @@ def event_histogram(event_filename, save_fig=False):
        contents
 
        Example:
-            event_filename = "/Users/human/Dropbox/Programs/unet/autopicked_events_03_13-07_09_2018.mrkr"
+            event_filename = "~/Dropbox/Programs/unet/autopicked_events_03_13-07_09_2018.mrkr"
             event_histogram(event_filename, save_fig=True)
     """
     # get info from marker file
@@ -1942,7 +1942,7 @@ def signal_histogram(event_filename, save_fig=False):
        contents
 
        Example:
-            event_filename = "/Users/human/Dropbox/Programs/unet/autopicked_events_03_13-07_09_2018.mrkr"
+            event_filename = "~/Dropbox/Programs/unet/autopicked_events_03_13-07_09_2018.mrkr"
             signal_histogram(event_filename, save_fig=True)
     """
     # get info from marker file
